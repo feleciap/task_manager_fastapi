@@ -42,23 +42,29 @@ venv\Scripts\activate      # для Windows
 
 ### 3. Установи зависимости
 
-`pip install -r requirements.txt`
+```
+pip install -r requirements.txt
+```
 
 ### 4. Запусти сервер
 
-`uvicorn src.main:app --reload`
+```
+uvicorn src.main:app --reload
+```
 
-```
 API будет доступен по адресу:
-http://127.0.0.1:8000
+`http://127.0.0.1:8000`
+
 Документация OpenAPI:
-http://127.0.0.1:8000/docs
-```
+`http://127.0.0.1:8000/docs`
+
 ## Тестирование
 
  Для запуска тестов используй:
 
-`pytest -v`
+```
+pytest -v
+```
 
 ## Примеры запросов
 Создание задачи
